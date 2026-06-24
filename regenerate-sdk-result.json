@@ -1,0 +1,10 @@
+{
+  "succeed_to_regenerate": [
+    "armbatch",
+    "armcosmos"
+  ],
+  "fail_to_regenerate": [],
+  "not_found_api_version": [],
+  "time_to_regenerate": "2026-06-24 07:34:45.781151",
+  "typespec_go_commit_hash": "5dec91993c0e8d0fbf66956266e5aadea51e4481"
+}
